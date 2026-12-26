@@ -2,6 +2,8 @@
 
 **https://atlas-xv.github.io/dark-horizon-code/**
 
+Με λογαριασμό, για πρόοδο σε κάθε συσκευή / With an account, for progress on every device: https://darkhorizoncode.knightwalker-game.workers.dev/
+
 Μάθε προγραμματισμό βήμα βήμα: 57 γλώσσες με θεωρία και ασκήσεις, στα ελληνικά και στα αγγλικά.
 Learn to code step by step: 57 languages with theory and exercises, in Greek and English.
 
