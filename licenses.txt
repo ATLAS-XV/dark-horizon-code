@@ -1,5 +1,7 @@
 Software by others that is part of Dark Horizon Code.
 
+The lessons are read by an artificial intelligence voice. The recordings were made in advance with Supertonic 3 by Supertone Inc. (https://huggingface.co/Supertone/supertonic-3, Open RAIL-M licence). The model itself is not part of Dark Horizon Code.
+
 R and webR are under the GNU GPL version 3. They ship unmodified and run as a separate program. Source code: https://github.com/r-wasm/webr and https://www.r-project.org
 
 Go runs on Yaegi, Copyright Containous SAS and Traefik Labs, Apache-2.0, https://github.com/traefik/yaegi
