@@ -2,6 +2,8 @@
 
 **https://atlas-xv.github.io/dark-horizon-code/**
 
+Με λίγα λόγια και εικόνες / In a few words and pictures: https://darkhorizonproject.com/dark-horizon-code/, στο / on [DarkHorizon Project](https://darkhorizonproject.com/).
+
 Με λογαριασμό, για πρόοδο σε κάθε συσκευή / With an account, for progress on every device: https://darkhorizoncode.knightwalker-game.workers.dev/
 
 Μάθε προγραμματισμό βήμα βήμα: 57 γλώσσες και vibe coding, με θεωρία και ασκήσεις, στα ελληνικά και στα αγγλικά.
