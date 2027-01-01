@@ -1,2 +1,3 @@
 <!doctype html><meta charset="utf-8"><title>preview</title>
-<script>addEventListener('message', (e) => { if (e.source === parent && typeof e.data?.html === 'string') { document.open(); document.write(e.data.html); document.close(); } }, { once: true });</script>
+<!-- Learner code runs here, so only inside a sandbox, where the origin is "null". Without this, any site could frame this file and run its code as ours: GitHub Pages sends no header against it. -->
+<script>addEventListener('message', (e) => { if (self.origin === 'null' && e.source === parent && typeof e.data?.html === 'string') { document.open(); document.write(e.data.html); document.close(); } }, { once: true });</script>
